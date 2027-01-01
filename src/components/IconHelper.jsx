@@ -1,0 +1,63 @@
+import React from 'react';
+import {
+  Activity,
+  AlertTriangle,
+  BarChart3,
+  Building2,
+  Camera,
+  CheckCircle2,
+  ClipboardList,
+  Clock,
+  Construction,
+  Download,
+  Droplets,
+  Lightbulb,
+  MapPin,
+  MessageSquare,
+  PawPrint,
+  Printer,
+  QrCode,
+  Search,
+  ShieldAlert,
+  ShieldCheck,
+  TrafficCone,
+  Trash2,
+  TrendingUp,
+  Users,
+  Waves,
+  Wind,
+} from 'lucide-react';
+
+const ICONS = {
+  Activity,
+  AlertTriangle,
+  BarChart3,
+  Building2,
+  Camera,
+  CheckCircle2,
+  ClipboardList,
+  Clock,
+  Construction,
+  Download,
+  Droplets,
+  Lightbulb,
+  MapPin,
+  MessageSquare,
+  PawPrint,
+  Printer,
+  QrCode,
+  Search,
+  ShieldAlert,
+  ShieldCheck,
+  TrafficCone,
+  Trash2,
+  TrendingUp,
+  Users,
+  Waves,
+  Wind,
+};
+
+export function DynamicIcon({ name, className = 'w-5 h-5' }) {
+  const Component = ICONS[name] || AlertTriangle;
+  return <Component className={className} aria-hidden="true" />;
+}
