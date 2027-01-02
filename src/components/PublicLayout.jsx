@@ -28,26 +28,9 @@ export function PublicLayout({ children }) {
 
   return (
     <div className="min-h-screen flex flex-col bg-light-surface text-light-on-surface">
-      {/* Official Civic Utility Strip */}
-      <div className="bg-light-inverse-surface text-light-inverse-on-surface border-b border-light-outline-variant/20 no-print">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 py-2 flex flex-wrap items-center justify-between gap-2 sm:gap-4">
-          <span className="font-body text-label-sm text-light-inverse-on-surface/90">
-            SIH26043 • Smart-City Governance &amp; Public Grievance Redressal Portal
-          </span>
-          <div className="flex items-center gap-4 sm:gap-6">
-            <span className="font-mono text-label-sm text-light-inverse-on-surface/90 tabular-nums">
-              Helpline: +91 1800-260-4300
-            </span>
-            <span className="hidden sm:inline font-body text-label-sm text-light-inverse-on-surface/90">
-              support@civicconnect.gov.in
-            </span>
-          </div>
-        </div>
-      </div>
-
       {/* Top Navigation */}
       <header className="sticky top-0 z-30 bg-light-surface-container-lowest/95 backdrop-blur border-b border-light-outline-variant/60 no-print">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+        <div className="max-w-[1520px] mx-auto px-5 sm:px-8 lg:px-12 h-20 flex items-center justify-between gap-4">
           <Link to="/" className="flex items-center gap-3 shrink-0">
             <img
               src="/images/civic_logo.png"
@@ -185,7 +168,7 @@ export function PublicLayout({ children }) {
 
       {/* Inverse Dark Footer */}
       <footer className="bg-light-inverse-surface text-light-inverse-on-surface pt-16 pb-10 no-print">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 flex flex-col gap-12">
+        <div className="max-w-[1520px] mx-auto px-5 sm:px-8 lg:px-12 flex flex-col gap-12">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
             <div className="flex flex-col gap-4">
               <Link to="/" className="flex items-center gap-3">

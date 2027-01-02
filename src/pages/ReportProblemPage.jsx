@@ -95,7 +95,7 @@ export function ReportProblemPage() {
         </div>
       }
     >
-      <div className="flex flex-col gap-6 max-w-6xl mx-auto">
+      <div className="flex flex-col gap-6 max-w-[1440px] mx-auto">
         {/* Page Title Bar */}
         <section className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
           <div className="flex flex-col gap-1">

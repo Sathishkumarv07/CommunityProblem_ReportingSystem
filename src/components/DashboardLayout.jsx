@@ -288,7 +288,7 @@ export function DashboardLayout({
           </div>
         </header>
 
-        <main className="flex-1 p-4 sm:p-6 max-w-7xl w-full mx-auto">{children}</main>
+        <main className="flex-1 p-5 sm:p-8 lg:px-10 max-w-[1520px] w-full mx-auto">{children}</main>
       </div>
     </div>
   );

@@ -132,7 +132,7 @@ export function LandingPage() {
           <div className="absolute inset-0 bg-gradient-to-r from-light-surface-container-lowest/95 via-light-surface-container-lowest/85 to-light-surface-container-lowest/75" />
         </div>
 
-        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 py-12 lg:py-16 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <div className="relative z-10 max-w-[1520px] mx-auto px-5 sm:px-8 lg:px-12 py-16 lg:py-24 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
           <div className="lg:col-span-7 flex flex-col gap-6">
             <div className="flex flex-col gap-3">
               <span className="font-body text-label-sm text-light-secondary uppercase tracking-wider">
@@ -203,7 +203,7 @@ export function LandingPage() {
               <img
                 src="/images/hero_gov_portal.jpg"
                 alt="3D isometric illustration of a government smart-city civic hall connected to municipal infrastructure resolution"
-                className="w-full h-72 object-cover"
+                className="w-full h-80 lg:h-[360px] object-cover"
               />
             </div>
             <div className="bg-light-surface-container-low border border-light-outline-variant/60 rounded-md p-4 grid grid-cols-3 gap-3">
@@ -237,8 +237,8 @@ export function LandingPage() {
       </section>
 
       {/* Civic Transparency Metrics Strip */}
-      <section className="py-14 bg-light-surface">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 flex flex-col items-center gap-8">
+      <section className="py-16 lg:py-20 bg-light-surface">
+        <div className="max-w-[1520px] mx-auto px-5 sm:px-8 lg:px-12 flex flex-col items-center gap-10">
           <h2 className="font-headline text-headline-lg text-light-on-surface text-center text-balance">
             More than {totalLiveReported.toLocaleString()}+ civic problems reported &amp; counting
           </h2>
@@ -316,7 +316,7 @@ export function LandingPage() {
         id="services"
         className="py-16 bg-light-surface-container-lowest border-y border-light-outline-variant/40"
       >
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 flex flex-col gap-14">
+        <div className="max-w-[1520px] mx-auto px-5 sm:px-8 lg:px-12 flex flex-col gap-16">
           <div className="flex flex-col gap-2 max-w-2xl">
             <span className="font-body text-label-sm text-light-secondary uppercase tracking-wider">
               Civic Services
@@ -430,8 +430,8 @@ export function LandingPage() {
       </section>
 
       {/* About CivicConnect & How It Works */}
-      <section id="about" className="py-16 bg-light-surface">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 flex flex-col gap-10">
+      <section id="about" className="py-16 lg:py-20 bg-light-surface">
+        <div className="max-w-[1520px] mx-auto px-5 sm:px-8 lg:px-12 flex flex-col gap-10">
           <div className="flex flex-col gap-3 max-w-3xl">
             <span className="font-body text-label-sm text-light-secondary uppercase tracking-wider">
               About CivicConnect
@@ -493,9 +493,9 @@ export function LandingPage() {
       {/* Contact & Partner Onboarding */}
       <section
         id="contact"
-        className="py-16 bg-light-surface-container-lowest border-t border-light-outline-variant/40"
+        className="py-16 lg:py-20 bg-light-surface-container-lowest border-t border-light-outline-variant/40"
       >
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 flex flex-col gap-10">
+        <div className="max-w-[1520px] mx-auto px-5 sm:px-8 lg:px-12 flex flex-col gap-10">
           <div className="flex flex-col gap-2 max-w-2xl">
             <span className="font-body text-label-sm text-light-secondary uppercase tracking-wider">
               Contact &amp; Civic Support

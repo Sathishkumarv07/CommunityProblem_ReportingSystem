@@ -13,7 +13,7 @@ export function ServiceDetailPage() {
     <PublicLayout>
       {/* Service Hero */}
       <section className="bg-light-surface-container-lowest border-b border-light-outline-variant/60">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 py-14 flex flex-col gap-8">
+        <div className="max-w-[1520px] mx-auto px-5 sm:px-8 lg:px-12 py-16 flex flex-col gap-8">
           <div className="flex items-center gap-2 text-label-md text-light-on-surface-variant flex-wrap">
             <Link to="/" className="hover:text-light-primary">
               Home
@@ -89,7 +89,7 @@ export function ServiceDetailPage() {
 
       {/* Key Capabilities */}
       <section className="py-16 bg-light-surface">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 flex flex-col gap-10">
+        <div className="max-w-[1520px] mx-auto px-5 sm:px-8 lg:px-12 flex flex-col gap-10">
           <div className="flex flex-col gap-2 max-w-2xl">
             <span className="font-body text-label-sm text-light-secondary uppercase tracking-wider">
               Core Capabilities
